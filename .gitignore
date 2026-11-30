@@ -1,4 +1,10 @@
-# Ignorer complètement le dossier .vs et tout ce qu'il contient
+# Visual Studio
 **/LesPortesInfinies/.vs/
-**/obj/
 *.user
+
+# Fichiers de compilation
+**/bin/
+**/obj/
+=======
+**/obj/
+
