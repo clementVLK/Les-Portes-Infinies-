@@ -1,7 +1,7 @@
 # Visual Studio
 **/LesPortesInfinies/.vs/
 *.user
-
+ntm
 # Fichiers de compilation
 **/bin/
 **/obj/
